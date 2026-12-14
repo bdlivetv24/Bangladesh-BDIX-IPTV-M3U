@@ -3,104 +3,109 @@
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1797262360~Starts=1797258760~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=7ZaSPnBGyhQB6ty2qpiRmgo-J99PPG1NNPU418dVJQWZGxzkBobJ6eKOiV9iFDmy6wSZEfh3PaOHRkZEL42IAg&nocache=1797258759066
+https://prod-linear-media.toffeelive.com/cdn/live/n_tv/playlist.m3u8?edge-cache-token=Expires=1798301939~Starts=1798298339~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=feeysu4IhjBJEYk2JpQFF4WN9oymNxRXATxabEL67B6MJOTr1FU2oV-hJa8K26RJU4sM1BrXK-b621ywcp-kBw&nocache=1798298328702
 #EXTINF:-1 group-title="Bangladesh",Channel i
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1797262361~Starts=1797258761~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=YXmJdS1gYYcZyiJFf6zti9zdYiqrxwXxHaa7_PhsZFxFQWWm8aSz_CTU6UmVTnYTxOK4LiOxpKvH-MdgjY4FDg&nocache=1797258760362
+https://prod-linear-media.toffeelive.com/cdn/live/channel_i/playlist.m3u8?edge-cache-token=Expires=1798301941~Starts=1798298341~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=fGBjIBgu6GFFEHJ7pqY7CAOALbR11t-BihTtREw34muc99KDKzMMFLylVdzU9E-KavLfyjff0TtmCOKuc3eYAA&nocache=1798298330309
 #EXTINF:-1 group-title="Bangladesh",Somoy TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1797262362~Starts=1797258762~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=c5dOr2Q-rY5wiL-wTPlq3jEixQCQMDOcXiYZyD_96cpDnp0rKkPMjC8RlRUssc1EXu-soJJQZ6ub-f4apFbEBg&nocache=1797258761514
+https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1798301942~Starts=1798298342~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=3DxDHYHYrDfhn-v79wD3gTDzpezAlH3kMl56bmb7_w9fdne9GKAgjfVRB5fjEHLWDsc6JjZDZAQWgz1nyaBRBg&nocache=1798298331647
 #EXTINF:-1 group-title="Bangladesh",Bangla TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1797262375~Starts=1797258775~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=pZqL8kHfvuN2RI533XCSXaQVQUv_PAqYWvwckY3H3-oQZ_rOogwUMXzE2e1pQDhIlpdvwj4nleQxWWNGGpdoAg&nocache=1797258774199
+https://prod-linear-media.toffeelive.com/cdn/live/bangla_tv/playlist.m3u8?edge-cache-token=Expires=1798301943~Starts=1798298343~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=gAhDlkivWODI7HZDHNuq1sz5GDGoXLXcLacMQCLnMWXuyX0pARgiY_ghQ_hMl0uw3PLvtsJrpGEA7Cunu5CSCQ&nocache=1798298333072
 #EXTINF:-1 group-title="Bangladesh",Global TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1797262377~Starts=1797258777~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=_3I1FZKsuFcU_LeWnm9dlSU8xyp-fu_pU5j9anSIlKCaPkRyOCbnfwNEFmqnQrOXNVNRxap6bXhIoNNmG3PZBQ&nocache=1797258775928
+https://prod-linear-media.toffeelive.com/cdn/live/globaltv/playlist.m3u8?edge-cache-token=Expires=1798301945~Starts=1798298345~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=6cUmxg7BGTqlebGty18F_9qtCRdhJOdunan6f_9sGZZ9m1STW-3UeoEiFy0_ScR40TNAM7MNQwyeq9PWtA73Aw&nocache=1798298334532
 #EXTINF:-1 group-title="Bangladesh",Toffee Movies
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1797262378~Starts=1797258778~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=dYtmfvr2dKsW9gKrBn6NeMmS57XAZi6rcUPdsLJByOcvqeRBKmFbYPqCxTSEaGPGAKJwBghSgdUuolm75zc3CA&nocache=1797258777029
+https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/playlist.m3u8?edge-cache-token=Expires=1798301946~Starts=1798298346~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=7J9ZTyjqBf97tvxGex-DDi10CviiKfhlkKJDspVEQs7SFssryUeEZuBvGSNA3mOa-pp_RlsWWiVbQGdxpuRGCw&nocache=1798298335933
 #EXTINF:-1 group-title="Bangladesh",Jamuna TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1797262379~Starts=1797258779~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=q7ovc2wYMbRY-47iKFkb9hGvMl_av6PVdKlUOAX-fuStd3O_jr3qoKTvep3U3CUiFiuLNNGOPy9TmzkZZE0VCA&nocache=1797258777996
+https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1798301948~Starts=1798298348~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=16f5wx_JmfdVGRwquYdBQLRe3onVlroFxKGKQc04oLTqRAc5MRMDMsn_cnVCWoEkbfvyJDEw5Y0Mnbd8DGNdDg&nocache=1798298337138
 #EXTINF:-1 group-title="Bangladesh",Rajdhani TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1797262380~Starts=1797258780~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=NLEBl3bzY1-g86zJ2A9cD2j4WFPuaXABaaIMMwsnMQgbOCmsr8W3dN-IOrCnhmeN4SksDl3u3Vd_hCqiUsfJCw&nocache=1797258779324
+https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/playlist.m3u8?edge-cache-token=Expires=1798301949~Starts=1798298349~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=ItuphmdwG8zvCthsBT_sBIuRUV7elmPCHpCvpqiGUFjS6kEMicwoffmmSfTfjzRntqSG3M0H6FFiljj-WTDmCQ&nocache=1798298338518
 #EXTINF:-1 group-title="Bangladesh",Independent TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1797262382~Starts=1797258782~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=sg6bqwHCi_QgNdZJR7LIeG5_RzMKBp7Cr6oobp8fhdjzBNRnQ4Djizgh37lpU0cOm2lNYhPXteMn2D3sMkSXCg&nocache=1797258780662
+https://prod-linear-media.toffeelive.com/cdn/live/independent_tv/playlist.m3u8?edge-cache-token=Expires=1798301950~Starts=1798298350~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=B5Jpb4t3Fvef4RorAhEOx1PnDiRNG1ZgUM5FhT6wTvb8qnEQAP0ZeU7ZlOAWioP1CO5hQYc3qLde_FVmUBY6BQ&nocache=1798298340349
 #EXTINF:-1 group-title="Bangladesh",Toffee TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1797262383~Starts=1797258783~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=ZF4kmzMTrUYMihXBWSplo1-w61Z81yeyZVlZk7371A2nfeXHWo8WKDNwiZENRc7tOqWpJm4Ce1pfe7p9kG7nCQ&nocache=1797258781829
+https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/playlist.m3u8?edge-cache-token=Expires=1798301952~Starts=1798298352~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=HhzwN380u7oaiKIgYJqrxfbXZDFAWNc39su8puSVWmJ_0bNeJ9RUCkeH3rJ5qv9_o3M80VNsjECDNmACGSfTCA&nocache=1798298341622
 #EXTINF:-1 group-title="Bangladesh",Channel S
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1797262384~Starts=1797258784~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=y_QPC87zMaqPMnzoko2G-s4E8jzsupcc-oCTbk3tEjhhWrO-hCrEXiqjUoMxiLAZm5e3tQBjPyQaE2QzL535Cg&nocache=1797258783156
+https://prod-linear-media.toffeelive.com/cdn/live/channel_s_tv/playlist.m3u8?edge-cache-token=Expires=1798301953~Starts=1798298353~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=fTW38KXy6YaN7aRDlxxXIkNjzO8fgOZHm1FZo3f_9wa2-qPaZ14Jdwy8R5NZN9jDueK0kM3AJMq8uQNnqodyDw&nocache=1798298343073
 #EXTINF:-1 group-title="Bangladesh",Ekattor TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1797262385~Starts=1797258785~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=7jWdtAFrwu1VbELwwDRYZ8aNUSmicDRNS0UMxXiSwCulATfdDNrORLYZy-o3qDYzd_AFZgRL2RVNX6RIp3CABg&nocache=1797258784293
+https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1798301955~Starts=1798298355~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=dcSDHqRnuOtjCDclFmK8bS9LJaMPkZ7kIsREOdyoXXFByhOhN4Ywnr5pJ1DWZabUrCr4Sic6tKYSJUbOLmDHDw&nocache=1798298344531
 #EXTINF:-1 group-title="Bangladesh",Ananda TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1797262387~Starts=1797258787~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=TTyi-Q7RNx2Kb6IqEVwnDZkbWvV22YFOW7y6Fr0i5EU4AbDVOjb40YUYm59ukRBl4pVWM8JUE9Y-SoMZf7cNDw&nocache=1797258785636
+https://prod-linear-media.toffeelive.com/cdn/live/anandatv/playlist.m3u8?edge-cache-token=Expires=1798301956~Starts=1798298356~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=aP8nq7HOPXaN61ciS-sCDZHYLEtHgVkWIYTi2cWMyE__b9LJB9PlrSOGc_PtjIHAc0CZ7-asNJhUnLXhby9sCg&nocache=1798298346073
 #EXTINF:-1 group-title="Bangladesh",Bijoy TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1797262388~Starts=1797258788~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=ZI5qhIWfLRdPLZC7YXr07dNvklKlnY_1_4UJepXsOVoHclaMT0s-f5Ra8GTxTFG3gkHVy9qNmYaVzOX0SPJaBg&nocache=1797258786815
+https://prod-linear-media.toffeelive.com/cdn/live/bijoytv/playlist.m3u8?edge-cache-token=Expires=1798301958~Starts=1798298358~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=066NnmLrj_HdIkHzibYU_tPdqqaES3akSA3nw-x2yySsfXnCROL3CyH0bW01oa9ccYtn-lH4xlv1P3vNCtkXBw&nocache=1798298347463
 #EXTINF:-1 group-title="Bangladesh",Islamic TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1797262389~Starts=1797258789~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=urLhu-VnPs73Tbqdx8qNgo7lrIuH-qkXKgvWyt0BURLc2CodtQQMMAPFIaeMrxCBUBFkOaQir5hMiO6qdtXOBQ&nocache=1797258787962
+https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/playlist.m3u8?edge-cache-token=Expires=1798301959~Starts=1798298359~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=93Pk1pkChB6O-z1h3-mel6ZXocS4ynL9UZrGNPnypAqd_O1doqhEfxoyFFlCkOz60CpWf0rUs67vUODjkNE6CQ&nocache=1798298348803
 #EXTINF:-1 group-title="Bangladesh",Desh TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1797262390~Starts=1797258790~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=bB7DbYth1jxAkoYM_s3rAE5FoYtup2Ww4oA1GJJ4Rwh_RmkbVYJIVQHmSzCOeGhkt_jkPyuRDMHf9G2qKsA-Dw&nocache=1797258789036
+https://prod-linear-media.toffeelive.com/cdn/live/desh_tv/playlist.m3u8?edge-cache-token=Expires=1798301961~Starts=1798298361~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=kgj0hzQJGDldP_Tb2RPM-7vMbs1NQV75DnUbt_8YCeeVFTBPyjZ0Gnv6bMxt07y3Vu1APOTChMAfr_5wYUmjAA&nocache=1798298350163
 #EXTINF:-1 group-title="Bangladesh",Nexus TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1797262391~Starts=1797258791~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=vYyF2NyvzBmSrztUyXIrdSDmPdAB2p-SbSAWe2dRnXn5UsPYT8hMmL9qGQ4p9GVm8NKDSW7MkGgEtzs4nZOQCg&nocache=1797258790153
+https://prod-linear-media.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8?edge-cache-token=Expires=1798301962~Starts=1798298362~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=aD3Xb24AOSqnfviY3-QduKXcrwlfSdAmoBpSWPGO8MZgZtajTU2rbX9pz7DO_6dS_Ojhpf6DUFMZNGWAcF6-Aw&nocache=1798298351591
 #EXTINF:-1 group-title="Bangladesh",Mohona TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1797262392~Starts=1797258792~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=55_rzqBivUO4ToD5AqKRCbPdecFK17Hc5AUDYeWzLXeS56UUDHU8pF-Yt8M9WRA6bLFMpD6dgLsdvPPMtmFiDQ&nocache=1797258791558
+https://prod-linear-media.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8?edge-cache-token=Expires=1798301963~Starts=1798298363~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=X9JuVnyYziRe1kmxhaP1zEeFNq2tlLBDhif7rmvg6l0DSRz-4v9bUyp39hdQ5g0XRVxQlh5qxqogaSQsEVBtCg&nocache=1798298352969
 #EXTINF:-1 group-title="Bangladesh",Movie Bangla
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1797262394~Starts=1797258794~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=nJq63FNHIjqFHHndJdeCkkLr_Ovm4bLpO-muzeTtradw9XhBPuttRg-7Uzi3IQCkQL0T16wXe4wVCG0j0-sYBw&nocache=1797258793276
+https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/playlist.m3u8?edge-cache-token=Expires=1798301965~Starts=1798298365~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=f8nhtQcM5CN0r3rNCdwwRaQb8RTbjff5VVjaDACgWjK6FnbK7bWLkOm6M-NKsTIUGZ0gMcBcg5P9_lQSH1pZDg&nocache=1798298354388
 #EXTINF:-1 group-title="Bangladesh",Ekhon TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1797262395~Starts=1797258795~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=eg3o_8usdXifj9LoDWRqkq7ej4luxggJHQDLnD7V3PHg15_OlHvdQzrLHO9Qn7EGudzUTg2SEOcxGH6kbJ4_Aw&nocache=1797258794194
+https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1798301966~Starts=1798298366~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=e1t6sWJmX08X2VnBz0mmIYWSr-SR51B1r4sURBy2oI36IF-o3ECpbNjz1xkb_hUiX52iIyaOsw_0JRuZJfkABw&nocache=1798298355830
 #EXTINF:-1 group-title="Bangladesh",Asian TV
 #EXTVLCOPT:http-referrer=https://toffeelive.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
-https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1797262396~Starts=1797258796~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiNzNhN2FjYzgtNjM2NS00Yjk4LWE0Y2ItYWVmZjRmMTZmZWIwIn0~Signature=zE_efQH9EUt-oNG2sGxvvFW6tN7Tnl8ceyYIZnYLo_RHvpL3jT_waoSucihSuboyW-4U869AZbiA17D464-CBA&nocache=1797258795321
+https://prod-linear-media.toffeelive.com/cdn/live/asian_tv/playlist.m3u8?edge-cache-token=Expires=1798301968~Starts=1798298368~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDFhNDg2ZTUtZTBiNy00NGU0LWE0ODItYWQ0ZGI2MmI2ZDI0In0~Signature=iPCXuVDJlx-0kTlLprHiRGSvi65IDaU4oQlw1msDhdHKPN8dnLCjsALp4whJROX0-XW53vch2HQCyt8h2UPcDw&nocache=1798298357332
+#EXTINF:-1 group-title="Bangladesh",Sonyyay
+#EXTVLCOPT:http-referrer=https://toffeelive.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTHTTP:{"Referer":"https://toffeelive.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"}
+https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/playlist.m3u8?edge-cache-token=Expires=1797302002~Starts=1797298402~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZDQ1MTYxMTMtZDE0Mi00NzQ0LTkxNGYtMmUxYmE2OWI2YzVkIn0~Signature=b_naaKEFUXXGtQp2vgbJnr3tH0E4_1tXPAVym-oTZiJy_q2BBk9vD64EASzUWeQYPTAzUIYa4vd_PodYOFu1Aw&nocache=1797298401101
